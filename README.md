@@ -34,7 +34,8 @@
 - **Output directory:** `dist`
 - **YAML
    ![alt text](image-9.png)
-
+- **Calidad y automatización
+   ![alt text](image-12.png)
 
 ## Enlace del frontend publicado en S3 (o evidencia equivalente)
 - **Entrega el enlace del sitio. Si el laboratorio restringe el acceso público, entrega una evidencia equivalente: capturas del bucket con los archivos subidos, de la configuración de hosting estático y del sitio funcionando.
