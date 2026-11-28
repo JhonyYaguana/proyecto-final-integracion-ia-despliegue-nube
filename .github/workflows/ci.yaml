@@ -54,7 +54,7 @@ jobs:
       - name: Descargar artefacto
         uses: actions/download-artifact@v4
         with:
-          name: petfy-dist
+          name: huellitas-dist
           path: dist/
 
       - name: Configurar credenciales AWS
