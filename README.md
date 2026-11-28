@@ -49,13 +49,11 @@ http://proyecto-final-jhony-yaguana.s3-website-us-east-1.amazonaws.com/
 
 ## Captura de CI exitoso y artifact de build
 - **Entrega una captura de la ejecución exitosa del workflow (en verde) y otra donde se vea el artifact de build generado.
-![alt text](image-5.png)
-
-## Captura del análisis de IA y de un caso de error controlado
 - **Caso exitoso
-   ![alt text](image-3.png)
+   ![alt text](image-10.png)
+
 - **Caso fallido
-   ![alt text](image-4.png)
+   ![alt text](image-11.png)
 
 ## Registro de un cambio entre dos versiones publicadas
 - **Publica una primera versión de tu aplicación. Luego realiza un cambio, vuelve a compilar y publica una nueva versión.

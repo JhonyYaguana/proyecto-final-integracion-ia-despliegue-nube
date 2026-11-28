@@ -179,7 +179,7 @@ export default function App() {
               className={`fav-filter-btn ${onlyFavorites ? "active" : ""}`}
               onClick={() => setOnlyFavorites((prev) => !prev)}
             >
-              {onlyFavorites ? "♥ Solo favoritos" : "♡ Favoritos"}
+              {onlyFavorites ? "♥ Solo favoritos datos con IA" : "♡ Favoritos IA"}
             </button>
 
             {(searchQuery || speciesFilter !== "Todos" || sizeFilter !== "Todos" || onlyFavorites) && (
