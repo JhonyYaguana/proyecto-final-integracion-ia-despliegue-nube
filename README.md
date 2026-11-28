@@ -14,7 +14,7 @@
 ## Cómo levantar el proyecto en local
 1. Descomprime el archivo `.zip` y entra a la carpeta del proyecto:
    ```bash
-   cd adopcion-mascotas-react-vite
+   cd proyecto-final-integracion-ia-despliegue-nube-main
    ```
 2. Instala las dependencias:
    ```bash
@@ -32,6 +32,8 @@
 ## Despliegue en S3
 - **Build command:** `npm ci && npm run build`
 - **Output directory:** `dist`
+- **YAML
+   ![alt text](image-9.png)
 
 
 ## Enlace del frontend publicado en S3 (o evidencia equivalente)
