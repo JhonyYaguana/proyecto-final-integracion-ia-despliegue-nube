@@ -1,4 +1,4 @@
-name: CI/CD - Huellitas Adopción Mascotas
+name: CI/CD - PETFY
 
 on:
   push:
@@ -54,7 +54,7 @@ jobs:
       - name: Descargar artefacto
         uses: actions/download-artifact@v4
         with:
-          name: huellitas-dist
+          name: petfy-dist
           path: dist/
 
       - name: Configurar credenciales AWS
